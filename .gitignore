@@ -104,6 +104,7 @@ results/*.csv
 results/*.json
 data/features.csv
 data/eda/*.csv
+data/mp_raw.csv
 
 # Environment files
 .env
