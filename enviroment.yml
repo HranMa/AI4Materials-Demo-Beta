@@ -1,0 +1,21 @@
+name: ai4materials-beta
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.23
+  - pandas>=1.5
+  - matplotlib>=3.6
+  - seaborn>=0.12
+  - scikit-learn>=1.2
+  - shap>=0.41
+  - xgboost>=1.7
+  - mp-api>=0.39
+  - pymatgen>=2023.8.10
+  - matminer>=0.9.0
+  - joblib>=1.2
+  - pip:
+      - mp-api>=0.39
+
